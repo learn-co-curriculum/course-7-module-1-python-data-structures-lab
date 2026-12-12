@@ -9,11 +9,25 @@ def format_student_data(student):
     - Major
     such as: "ID: 10 | Name: Louis Medina | Major: Computer Science"
     """
-    pass
+    return f"ID: {student[0]} | Name: {student[1]} | Major: {student[2]}"
 
 def display_students(student_list):
     """
     Display all student records.
     Loop through the student_list and print each student using format_student_data().
     """
-    pass
+    for student in student_list:
+        print(format_student_data(student))
+
+def create_student_dictionary(student_list):
+    """
+    Create a dictionary of students using their IDs as keys.
+    """
+
+    return {
+        student[0]: {
+          "name": student[1],
+          "major": student[2]
+        }
+        for student in student_list
+    }
