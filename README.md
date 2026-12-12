@@ -19,6 +19,46 @@ In this lab, you will build a **Student Data Management System** that allows use
 
 This lab will help you apply Python **data structures** to solve real-world problems efficiently and dynamically.
 
+Implemented Features
+
+The Student Data Management System includes the following features:
+
+Student Records: Stores student IDs, names, and majors in a list of tuples.
+
+Student Filtering: Uses list comprehension to filter students by major, ignoring letter case.
+
+Student Formatting: Formats individual student records into readable strings.
+
+Student Display: Loops through student records and displays their details.
+
+Dictionary Conversion: Uses dictionary comprehension to organize student records by ID, making student lookups easier.
+
+Unique Majors: Uses set comprehension to identify distinct student majors.
+
+Student Generator: Uses a generator expression to retrieve students by major lazily.
+
+Project Structure
+
+lib/student_data.py — Student records.
+
+lib/filters.py — Student filtering.
+
+lib/data_processing.py — Student formatting, display, and dictionary conversion.
+
+lib/set_operations.py — Unique student majors.
+
+lib/data_generator.py — Generator for filtering student records.
+
+testing/ — Automated tests for the project.
+
+Running Tests
+
+Run all automated tests from the project root:
+
+pytest -v
+
+The project includes tests for filtering, formatting, displaying, dictionary conversion, unique majors, and generator functionality.
+
 ## Setup Instructions
 
 ### Fork and Clone the Repository
